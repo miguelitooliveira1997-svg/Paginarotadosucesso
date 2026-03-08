@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rota do Sucesso - O Mapa da sua Liberdade Financeira</title>
+    <style>
+        :root {
+            --bg: #0f172a; 
+            --card-bg: #1e293b; 
+            --primary: #10b981;
+            --secondary: #3b82f6; 
+            --text-main: #f8fafc; 
+            --text-dim: #94a3b8;
+            --accent: #f59e0b;
+            --whatsapp-green: #25d366;
+        }
+
+        body { 
+            font-family: 'Inter', -apple-system, sans-serif; 
+            background: var(--bg); 
+            color: var(--text-main); 
+            margin: 0; 
+            line-height: 1.6; 
+            overflow-x: hidden;
+        }
+        
+        /* Hero Section */
+        .hero { 
+            padding: 100px 20px; 
+            text-align: center; 
+            background: radial-gradient(circle at top right, #1e293b, #0f172a); 
+        }
+        
+        .hero h1 { 
+            font-size: clamp(2rem, 8vw, 3.5rem); 
+            margin-bottom: 20px; 
+            background: linear-gradient(90deg, #10b981, #3b82f6); 
+            -webkit-background-clip: text; 
+            -webkit-text-fill-color: transparent; 
+            font-weight: 800;
+        }
+        
+        .hero p { 
+            font-size: 1.2rem; 
+            color: var(--text-dim); 
+            max-width: 700px; 
+            margin: 0 auto 40px; 
+        }
+
+        /* Botão WhatsApp */
+        .btn-cta { 
+            background: var(--whatsapp-green); 
+            color: white; 
+            padding: 20px 40px; 
+            border-radius: 50px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            font-size: 1.2rem; 
+            transition: 0.3s; 
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2);
+        }
+        
+        .btn-cta:hover { 
+            transform: translateY(-5px); 
+            box-shadow: 0 15px 30px rgba(37, 211, 102, 0.4); 
+            filter: brightness(1.1);
+        }
+
+        /* Features Grid */
+        .features { 
+            padding: 80px 20px; 
+            max-width: 1100px; 
+            margin: 0 auto; 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+            gap: 30px; 
+        }
+        
+        .feature-card { 
+            background: var(--card-bg); 
+            padding: 30px; 
+            border-radius: 20px; 
+            border: 1px solid #334155; 
+            transition: 0.3s; 
+        }
+        
+        .feature-card:hover { 
+            border-color: var(--primary); 
+            transform: scale(1.02);
+        }
+        
+        .feature-card h3 { 
+            color: var(--primary); 
+            margin-top: 0; 
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .feature-card p { 
+            color: var(--text-dim); 
+            font-size: 0.95rem; 
+            margin-bottom: 0;
+        }
+
+        /* App Preview */
+        .preview { 
+            background: #000; 
+            border-radius: 40px; 
+            padding: 12px; 
+            border: 5px solid #334155; 
+            max-width: 280px; 
+            margin: 60px auto 0; 
+            box-shadow: 0 30px 60px rgba(0,0,0,0.6); 
+        }
+        
+        .preview-screen { 
+            background: var(--bg); 
+            border-radius: 30px; 
+            padding: 25px 20px; 
+            text-align: left; 
+        }
+        
+        .notch { 
+            height: 18px; 
+            width: 100px; 
+            background: #000; 
+            margin: -10px auto 20px; 
+            border-radius: 0 0 15px 15px; 
+        }
+
+        footer { 
+            text-align: center; 
+            padding: 60px 20px; 
+            color: var(--text-dim); 
+            border-top: 1px solid #334155; 
+            font-size: 0.9rem;
+        }
+
+        .highlight { color: var(--secondary); font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Trace sua <span style="color: var(--primary);">Rota</span>.<br>Conquiste o Sucesso.</h1>
+        <p>A ferramenta inteligente que utiliza sua <b>Renda Mensal</b> e <b>Perfil de Investidor</b> para calcular o caminho exato até sua liberdade financeira.</p>
+        
+        <a href="https://wa.me/qr/PZF2EQ7ZY7IOP1?text=Olá!%20Gostaria%20de%20pedir%20o%20acesso%20ao%20aplicativo%20Rota%20do%20Sucesso." 
+           class="btn-cta" 
+           target="_blank">
+            <span>Pedir Acesso pelo WhatsApp</span>
+        </a>
+        
+        <div class="preview">
+            <div class="notch"></div>
+            <div class="preview-screen">
+                <div style="font-size: 0.6rem; color: var(--text-dim); letter-spacing: 1px;">TOTAL ACUMULADO</div>
+                <div style="font-size: 1.6rem; font-weight: bold; color: var(--primary); margin-bottom: 20px;">R$ 142.500,00</div>
+                
+                <div style="font-size: 0.6rem; color: var(--text-dim); margin-bottom: 5px;">ESTRATÉGIA: MODERADA</div>
+                <div style="height: 8px; background: #334155; border-radius: 4px; overflow: hidden; display: flex;">
+                    <div style="width: 40%; background: var(--primary);"></div>
+                    <div style="width: 30%; background: var(--secondary);"></div>
+                    <div style="width: 30%; background: var(--accent);"></div>
+                </div>
+                <p style="font-size: 0.65rem; color: var(--text-dim); margin-top: 15px; border-top: 1px solid #334155; pt: 10px;">
+                    💡 Próximo passo: Aportar em <span class="highlight">Ações BR</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">
+            <h3>🎯 Inteligência de Perfil</h3>
+            <p>Seu capital distribuído com sabedoria entre Renda Fixa, Ações, FIIs e Cripto, respeitando seu apetite ao risco.</p>
+        </div>
+        <div class="feature-card">
+            <h3>⚖️ Rebalanceamento Automático</h3>
+            <p>O app identifica o que está "barato" na sua carteira e indica exatamente onde investir o aporte do mês.</p>
+        </div>
+        <div class="feature-card">
+            <h3>💸 Regra 50/20/30</h3>
+            <p>Controle de gastos essenciais e não essenciais integrado para garantir que seu futuro seja prioridade hoje.</p>
+        </div>
+        <div class="feature-card">
+            <h3>📈 Simulador de Sucesso</h3>
+            <p>Veja a data real da sua aposentadoria mudar conforme você aumenta seus aportes e otimiza seus gastos.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p><b>ROTA DO SUCESSO</b> - Inteligência de Perfil & Gestão de Ativos</p>
+        <p>© 2026. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
